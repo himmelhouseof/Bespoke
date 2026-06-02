@@ -1,0 +1,6 @@
+{
+  "name": "Himmel Extended",
+  "description": "The Personal Bespoke Perfume Experience. Create your own fragrance formulas through stories or AI-guided personality matchers, track curing stages, join the Loyalty Club, and share recipes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
